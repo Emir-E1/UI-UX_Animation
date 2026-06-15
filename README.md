@@ -1,17 +1,45 @@
-# React + Vite
+# 🎨 UI Animation Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository is a personal collection of UI components and animations that I built while learning and experimenting with modern frontend development.
 
-Currently, two official plugins are available:
+It’s mainly focused on interactive interfaces, micro-interactions, and motion design in React.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Purpose
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The goal of this repo is to:
 
-## Expanding the ESLint configuration
+- Explore advanced React patterns
+- Build reusable animated components
+- Experiment with smooth and meaningful interactions
+- Create a small “playground” of UI ideas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# UI-UX_Animation
+---
+
+## 🧰 Tech Stack
+
+- React 19
+- Tailwind CSS
+- shadcn/ui
+- Framer Motion
+- TypeScript (optional depending on components)
+
+---
+
+## ✨ What you’ll find here
+
+A growing collection of components such as:
+
+- Animated buttons
+- Hover interactions
+- Reaction systems (like LinkedIn-style)
+- Expandable cards
+- Floating / sticky UI elements
+- Custom transitions and micro-animations
+
+---
+
+## 📁 Structure
+
+Each component is self-contained:
